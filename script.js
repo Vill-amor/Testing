@@ -1,11 +1,11 @@
-const bgMusic = document.getElementById("bg-music");
+const BG-music = document.getElementById("bg-music");
 
-if (bgMusic) {
-    bgMusic.volume = 1.0;
+if (BG-music) {
+    BG-music.volume = 1.0;
 
-    bgMusic.play().catch(() => {
+    BG-music.play().catch(() => {
         const startOnInteraction = () => {
-            bgMusic.play().catch(() => {});
+            BG-music.play().catch(() => {});
             document.removeEventListener("click", startOnInteraction);
             document.removeEventListener("touchstart", startOnInteraction);
         };
